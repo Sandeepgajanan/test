@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View Report</title>
+
+    <style type="text/css">body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+/* .report-container {
+  max-width: 800px;
+  margin: auto;
+  border: 1px solid #ddd;
+  padding: 20px;
+} */
+/* .report-container2 {
+  max-width: 800px;
+  margin: auto;
+  border: 1px solid #ddd;
+  padding: 20px;
+} */
+
+.img_header_centered img {
+    height: min(30px, 8vw);
+    max-width: 100%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.img_medium_none img {
+    height: 65px; /* Maintain aspect ratio */
+    /*align center */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.img_footer_right_150 {
+    display: flex;
+    justify-content: flex-end;
+}
+
+    .img_footer_right_150 img {
+        height: min(150px, 8vw);
+    }
+
+.header {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.large_bold_black {
+    font-size: 1.9em;
+    font-weight: bold;
+    color: black;
+}
+
+.large_bold_red {
+    font-size: 1.9em;
+    font-weight: bold;
+    color: #d83936;
+}
+
+.large_italic_red {
+    font-size: 1.9em;
+    /* font-weight: bold; */
+    color: #d83936;
+    font-style: italic;
+}
+
+.title_subtext {
+    font-size: 0.8em;
+    font-weight: bold;
+    margin-left: 140px;
+}
+
+.normal_bold_darkred {
+    font-weight: bold;
+    color: #a73a3a;
+}
+
+.normal_bold_red {
+    font-weight: bold;
+    color: red;
+}
+
+.normal_bold_black {
+    font-weight: bold;
+}
+
+.normal_regular_cyan {
+    color: cyan;
+}
+
+.normal_regular_blue {
+    color: #007acc;
+}
+
+.normal_regular_black {
+    color: black;
+}
+
+.normal_regular_blue_006bb3 {
+    color: #006bb3;
+}
+
+.normal_regular_blue_008ae6 {
+    color: #008ae6;
+}
+
+.normal_regular_blue_005f99 {
+    color: #005f99;
+}
+
+.normal_regular_blue_3399ff {
+    color: #3399ff;
+}
+
+.normal_regular_blue_1a75ff {
+    color: #1a75ff;
+}
+
+.grid2-4_container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    font-size: 0.95em;
+}
+
+.grid11-13_container {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    font-size: 0.95em;
+}
+
+hr {
+    margin: 15px 0;
+}
+
+.grid2 {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 2px 10px;
+    max-width: 400px;
+    padding: 0px;
+}
+
+.grid4 {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 2px 10px;
+    max-width: 400px;
+    padding: 0px;
+}
+
+.grid5 {
+    margin-bottom: 2px;
+    font-size: 0.95em;
+    display: grid;
+    grid-template-columns: 140px auto;
+    row-gap: 4px;
+}
+
+.grid7 {
+    font-size: 1em;
+    line-height: 1.1em;
+    margin-bottom: 30px;
+}
+
+.grid11 {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 2px 10px;
+    max-width: 400px;
+    padding: 0px;
+}
+
+.grid12 {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 2px 10px;
+    max-width: 400px;
+    padding: 0px;
+}
+
+.grid13 {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 2px 10px;
+    max-width: 400px;
+    padding: 0px;
+}
+
+.grid14 {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 0;
+    max-width: 400px;
+    padding: 0px;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    border: 1px solid #999;
+    padding: 5px;
+    text-align: left;
+}
+
+th {
+    background-color: #f0f0f0;
+}
+
+/* added by sandeep*/
+.img_top img {
+    height: 100px;
+    width: 500px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.grid3 {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 2px 10px;
+    max-width: 400px;
+    padding: 0px;
+}
+
+.grid15 {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    padding: 5px;
+}
+
+    .grid15 img {
+        height: min(150px, 8vw);
+    }
+
+.report-table1 th:first-child,
+.report-table1 td:first-child {
+    width: 40%;
+}
+
+.report-table1 th,
+.report-table1 td {
+    font-weight: normal;
+    width: 20%;
+    padding: 10px;
+}
+
+.heading_left {
+    text-align: left;
+    font-weight: bold;
+    margin: 1rem 0;
+}
+
+.heading_right {
+    text-align: right;
+    font-weight: bold;
+    margin: 1rem 0;
+}
+
+.heading_center {
+    text-align: center;
+    font-weight: bold;
+    margin: 1rem 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+    width: 100%;
+}
+
+.footerlogo {
+    width: 8vw;
+}
+
+.sign {
+    width: 8vw;
+    margin: 0;
+    display: block;
+}
+
+.page-break {
+    page-break-before: always;
+    break-before: page;
+}
+</style>
+</head>
+<body>
+    <div class="report-container">
+        <div class="grid0">
+            <div id="LAY_LOCAL_GRID_0__LBL_1" class="img_header_centered" style="display:none;"><img src="http://13.68.158.142:40013/uploads/MINTEPV/logo/ALMASONS/ALMASONS_LOGO.PNG" alt="Icon for Icon" class="img_header_centered"></div>
+            <div id="LAY_LOCAL_GRID_0__LBL_2" class="normal_bold_black" style="display:none;">: PDF_GRID_0_LBL_2</div>
+            <div id="LAY_LOCAL_GRID_0__LBL_3" class="normal_bold_black" style="display:none;"></div>
+        </div>
+        <div class="header">
+            <div id="LAY_LOCAL_GRID_1__LBL_1" class="img_top"><img src="http://40.81.229.76:58011/uploads/NAYAKS0100/Nayak's%20clinic%20-%20Metanoya%20(4000%20x%201200%20px).png" alt="Icon for Dr.Rajesh Mendonca" class="img_top"></div>
+            <div id="LAY_LOCAL_GRID_1__LBL_2"></div>
+            <div id="LAY_LOCAL_GRID_1__LBL_3" class="normal_bold_black">M.B.B.S (General Practitioner)</div>
+        </div>
+
+        <div class="grid2-4_container">
+            <div class="grid2">
+                <span id="LAY_LOCAL_GRID_2__LBL_1" class="normal_bold_black">Reg.No. 19172</span>
+                <span id="LAY_LOCAL_GRID_2__LBL_2" class="normal_bold_black"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_3" class="normal_bold_red">"ALMASONS CLINIC"</span>
+                <span id="LAY_LOCAL_GRID_2__LBL_4" class="normal_bold_darkred"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_5" class="normal_bold_black">Paradise Streak</span>
+                <span id="LAY_LOCAL_GRID_2__LBL_6" class="normal_bold_black"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_7" class="normal_bold_black">Bejai, Museum Road</span>
+                <span id="LAY_LOCAL_GRID_2__LBL_8" class="normal_bold_black"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_9" class="normal_bold_black">Almasons</span>
+                <span id="LAY_LOCAL_GRID_2__LBL_10" class="normal_bold_black"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_11"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_12"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_13"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_14"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_15"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_16"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_17"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_18"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_19"></span>
+                <span id="LAY_LOCAL_GRID_2__LBL_20"></span>
+            </div>
+
+            <div class="grid3">
+                <div id="LAY_LOCAL_GRID_3__LBL_1" class="normal_bold_black">Reg.No. 19172</div>
+                <div id="LAY_LOCAL_GRID_3__LBL_2" class="normal_bold_black"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_3" class="normal_bold_black">ALMASONS CLINIC</div>
+                <div id="LAY_LOCAL_GRID_3__LBL_4" class="normal_bold_red"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_5" class="normal_bold_black">Paradise Streak</div>
+                <div id="LAY_LOCAL_GRID_3__LBL_6" class="normal_bold_black"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_7" class="normal_bold_black">Bejai, Museum Road</div>
+                <div id="LAY_LOCAL_GRID_3__LBL_8" class="normal_bold_black"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_9" class="normal_bold_black">Almasons</div>
+                <div id="LAY_LOCAL_GRID_3__LBL_10" class="normal_bold_black"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_11"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_12"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_13"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_14"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_15"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_16"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_17"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_18"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_19"></div>
+                <div id="LAY_LOCAL_GRID_3__LBL_20"></div>
+            </div>
+
+            <div class="grid4">
+                <span id="LAY_LOCAL_GRID_4__LBL_1" class="normal_regular_cyan">Clinic</span>
+                <span id="LAY_LOCAL_GRID_4__LBL_2" class="normal_regular_cyan">: 0824 3501637</span>
+                <span id="LAY_LOCAL_GRID_4__LBL_3" class="normal_regular_cyan">Phone</span>
+                <span id="LAY_LOCAL_GRID_4__LBL_4" class="normal_regular_cyan">: 9844043077</span>
+                <span id="LAY_LOCAL_GRID_4__LBL_5" class="normal_bold_black">Timings</span>
+                <span id="LAY_LOCAL_GRID_4__LBL_6" class="normal_bold_black">: 1.00 - 7.00 p.m</span>
+                <span id="LAY_LOCAL_GRID_4__LBL_7" class="normal_bold_darkred">Working Days</span>
+                <span id="LAY_LOCAL_GRID_4__LBL_8" class="normal_bold_darkred">: Sunday To Saturday</span>
+                <span id="LAY_LOCAL_GRID_4__LBL_9" class="normal_bold_black">Email</span>
+                <span id="LAY_LOCAL_GRID_4__LBL_10" class="normal_bold_black">: Almasons@gmail.com</span>
+                <span id="LAY_LOCAL_GRID_4__LBL_11"></span>
+                <span id="LAY_LOCAL_GRID_4__LBL_12"></span>
+                <span id="LAY_LOCAL_GRID_4__LBL_13"></span>
+                <span id="LAY_LOCAL_GRID_4__LBL_14"></span>
+                <span id="LAY_LOCAL_GRID_4__LBL_15"></span>
+                <span id="LAY_LOCAL_GRID_4__LBL_16"></span>
+                <span id="LAY_LOCAL_GRID_4__LBL_17"></span>
+                <span id="LAY_LOCAL_GRID_4__LBL_18"></span>
+                <span id="LAY_LOCAL_GRID_4__LBL_19"></span>
+                <span id="LAY_LOCAL_GRID_4__LBL_20"></span>
+            </div>
+        </div>
+
+        <hr>
+        <div class="grid5"><div class="normal_bold_black">Patient Name</div><div>: Praveen</div><div class="normal_bold_black">Contact Number</div><div>: 7676701659</div><div class="normal_bold_black">Age</div><div>: 30</div><div class="normal_bold_black">Email</div><div>: </div><div class="normal_bold_black">Address</div><div>: Madantyar</div><div class="normal_bold_black">NOTES</div><div>: </div></div>
+
+        <div class="grid6"></div>
+        <div class="grid7"><table class="report-table"><thead><tr><th class="normal_bold_black">Medicine Name</th><th class="normal_bold_black">Brand</th><th class="normal_bold_black">Frequency</th><th class="normal_bold_black">Quantity</th><th class="normal_bold_black">Suggested Pharmacy</th><th class="normal_bold_black">Pharmacy Address</th></tr></thead><tbody><tr><td class="field-value">Dolo</td><td class="field-value">Alembic Pharma</td><td class="field-value">1-0-1</td><td class="field-value">10</td><td class="field-value">Sandeep Bhandari</td><td class="field-value">s@gma Bhandival, Katgal, Taluk:Kumta, 581362</td></tr></tbody></table></div>
+
+        <div class="grid8">
+            <div id="LAY_LOCAL_GRID_8__LBL_1" class="large_italic_red"></div>
+            <div id="LAY_LOCAL_GRID_8__LBL_2" class="normal_bold_black"></div>
+            <div id="LAY_LOCAL_GRID_8__LBL_3" class="normal_bold_black" style="display:none;"></div>
+        </div>
+
+        <div class="grid9"></div>
+    </div>
+</body>
+</html>
